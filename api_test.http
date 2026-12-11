@@ -1,0 +1,19 @@
+### 老人登录
+POST http://127.0.0.1:5000/api/auth/elderly/login
+Content-Type: application/json
+
+{
+  "account":"test_old",
+  "password":"123456"
+}
+
+### 一键紧急求助SOS
+POST http://127.0.0.1:5000/api/alert/sos
+Content-Type: application/json
+
+{
+  "location":"幸福社区1栋"
+}
+
+### 管理员查询工单列表
+GET http://127.0.0.1:5000/api/admin/order/list?page=1&page_size=10
